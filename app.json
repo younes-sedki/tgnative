@@ -18,14 +18,16 @@
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "TeleDrive needs photo access to upload images.",
         "NSPhotoLibraryAddUsageDescription": "TeleDrive needs access to save files.",
-        "NSDocumentsFolderUsageDescription": "TeleDrive needs access to upload files."
+        "NSDocumentsFolderUsageDescription": "TeleDrive needs access to upload files.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
       "package": "com.teledrive.app",
       "permissions": [
-        "READ_EXTERNAL_STORAGE",
-        "WRITE_EXTERNAL_STORAGE"
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "plugins": [
@@ -38,6 +40,14 @@
         }
       ],
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "ff249e2c-5cb8-4841-89e4-5686289d63d6"
+      }
+    }
   }
 }
