@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "TeleDrive",
+    "slug": "teledrive",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "teledrive",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F0F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.teledrive.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "TeleDrive needs photo access to upload images.",
+        "NSPhotoLibraryAddUsageDescription": "TeleDrive needs access to save files.",
+        "NSDocumentsFolderUsageDescription": "TeleDrive needs access to upload files."
+      }
+    },
+    "android": {
+      "package": "com.teledrive.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-document-picker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TeleDrive needs access to upload photos."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
